@@ -134,5 +134,13 @@
     "path": "https://spinningtop-ui-gallery.tonykober.workers.dev",
     "date": "2026-11-22",
     "archived": false
+  },
+  {
+    "title": "陀螺 UI 語系圖片路徑對照",
+    "desc": "娜美 ui-usage-audit 掃描結果：Fight Ui/texture 與 4 個語系資料夾，1627 張圖、1101 卡；可勾選共用圖片，設定只存在本機瀏覽器或 JSON 匯出入。",
+    "icon": "🗂️",
+    "path": "ui-usage-audit/index.html",
+    "date": "2026-12-06",
+    "archived": false
   }
 ]
