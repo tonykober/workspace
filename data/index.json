@@ -142,5 +142,13 @@
     "path": "https://ui-usage-audit.tonykober.workers.dev/",
     "date": "2026-12-06",
     "archived": false
+  },
+  {
+    "title": "Spine 4.x→3.8 轉檔工具簡報",
+    "desc": "Spine 4.x 轉 3.8 轉檔工具網頁簡報（19 頁，左右鍵翻頁、N 開講者備註）",
+    "icon": "🦴",
+    "path": "spine-converter-deck.html",
+    "date": "2026-12-14",
+    "archived": false
   }
 ]
