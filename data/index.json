@@ -150,5 +150,13 @@
     "path": "spine-converter-deck.html",
     "date": "2026-12-14",
     "archived": false
+  },
+  {
+    "title": "從影片到 Biped（精簡版）",
+    "desc": "3ds Max 2022 Biped 動作簡報：影片逐幀對照、旋踢與挖礦動作修正比較",
+    "icon": "🥋",
+    "path": "Biped-Motion/index.html",
+    "date": "2026-12-22",
+    "archived": false
   }
 ]
